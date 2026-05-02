@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is javascript class</h1>
+    <p id="show"></p>
+    <p id="age"></p>
+    <p id="result"></p>
+    <p id="varDemo"></p>
+<script>
+    document.getElementById("show").innerHTML="Welcome to JavaScript";
+    document.getElementById("age").innerHTML="I am " + 40;
+    let score = 40;
+    if(score >50){
+        document.getElementById('result').innerHTML="passed";
+
+    }else{
+        document.getElementById('result').innerHTML="Failed"
+    };
+    let name ="Zaidu Aliyu";
+    let Age=24;
+    let Course="CyberSecurity"
+    document.getElementById("varDemo").innerHTML="my name is " + name  +" i am "+ Age +" i am Studying "+Course;
+  
+</script>
+<p id="funcDemo"></p>
+<button onclick="greetUser('Ahmad')">Click me</button>
+<script>
+function greetUser(userName){
+
+ document.getElementById("funcDemo").innerHTML = "you cliked me " +userName;
+  alert("registration Sucessiful "+ userName+ "!");
+}
+</script>
+</body>
+</html>
